@@ -60,7 +60,7 @@ Instead of allowing the main model to directly process extremely large datasets,
 
 # Architecture Overview
 
-![Architecture Diagram](docs/architecture_v4.svg)
+![Architecture Diagram](docs/architecture_v4_dark.svg)
 
 Core concepts:
 
